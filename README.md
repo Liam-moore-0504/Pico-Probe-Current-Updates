@@ -4,7 +4,6 @@
 
 Pico Probe is research software for AI-assisted mathematics. It turns an investigation into a persistent graph of questions, conjectures, evidence, objections, computations, formal checks, discarded routes, and human decisions—not merely a final AI answer.
 
-Built with Codex for OpenAI Build Week 2026.
 
 ## Inspiration
 
